@@ -8,4 +8,4 @@ _TuxOnIce has a long feature list, including the ability to cancel hibernating o
 
 _The TuxOnIce website ([http://tuxonice.nigelcunningham.com.au/](http://tuxonice.nigelcunningham.com.au/)) and mailing lists provide support for dealing with issues._
 
-_The primary author of TuxOnIce is Nigel Cunningham. A huge thanks must also go to Bernard Blackham, Florent Chabaud, Pavel Machek, Gabor Kuti and Michael Frank along with many others who have tested and contributed to the development of TuxOnIce._
+_The primary author of TuxOnIce is [Nigel Cunningham](github.com/NigelCunningham). A huge thanks must also go to Bernard Blackham, Florent Chabaud, Pavel Machek, Gabor Kuti and Michael Frank along with many others who have tested and contributed to the development of TuxOnIce._
